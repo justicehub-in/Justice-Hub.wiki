@@ -130,3 +130,5 @@
 
 * Data Catalogue
   * for those who don’t wanna add their data directly on JH but are open to share case by case basis so they just wanna tell that we have the data.
+* Search
+  * Search data from custom hierarchy and tags(may not be captured as part of the dataset)
