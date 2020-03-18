@@ -2,24 +2,24 @@
 
 ---
 
-### Prioritization for 1st Phase:
+### Alpha:
 
 * User Registration
   * Email verification
   * One role for all the users to begin with: `Contributor`.
-  * Social media integration.
   * Details to capture:
     * Email
     * Name
     * Organisation/Affiliation
     * Webiste/blog
     * Bio
+
 * Member Page
   * Features
     * Profile Details
     * Uploaded datasets
 
-* Partners - Organisations
+* Partners - Organizations
   * Org creation is managed by CDL where we create and assign and Admin.
   * Details to capture
     * Name
@@ -37,13 +37,9 @@
     * Dataset wise downloads
     * Total impressions
     * Unique visitors
-    * Google Analytics
 
 * User-Org Flow
   * Only orgs can add users.
-
-* Data Upload Flow
-  * Draft > moderated by CDL > published.
 
 * Data upload
   * Metadata
@@ -98,6 +94,19 @@
   * Time Period
   * Organisation
 
+---
+
+### TBD post Alpha
+
+* User Registration
+  * Social media integration.
+
+* Partners - Organisations
+  * Features
+    * Google Analytics
+
+* Data Upload Flow
+  * Draft > moderated by CDL > published.
 ---
 
 ### Suggestions on features
